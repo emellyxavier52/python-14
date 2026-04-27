@@ -1,0 +1,7 @@
+# Exercicio 3: Usando modulo math
+import math
+
+numeros = [36,64,100]
+
+for num in numeros:
+    print(f"Raiz quadrada de {num} = {math.sqrt(num)}")
